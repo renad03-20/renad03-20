@@ -4,9 +4,9 @@ I'm Rinad, a Computer Science student based in Saudi Arabia.
 
 I mostly work on backend and full-stack projects using Python and Django, while also exploring AI and machine learning.
 
-I enjoy building projects from scratch and turning ideas into real applications, especially things related to education, productivity, and cats 🐈
+I enjoy building projects from scratch and turning ideas into real applications, especially things related to education, productivity.
 
-Right now, I'm focusing on improving my software engineering skills, solving LeetCode problems, and building stronger real-world projects.
+Right now, I'm focusing on improving my software engineering skills, and building stronger real-world projects.
 
 ---
 
@@ -15,7 +15,7 @@ Right now, I'm focusing on improving my software engineering skills, solving Lee
 * Python, Django, Flask
 * SQL, HTML, CSS, JavaScript
 * Git & GitHub
-* VS Code, Figma
+* VS Code
 * Bootstrap
 
 ---
@@ -32,7 +32,7 @@ Right now, I'm focusing on improving my software engineering skills, solving Lee
 # A Bit About Me
 
 * 🐈 I love cats
-* 🎨 Into digital art and design
+* 🎨 Into real & digital art and design
 * 🧠 Interested in AI and backend systems
 * 🌱 Always learning something new
 * ☕ Probably coding late at night
@@ -45,5 +45,6 @@ Right now, I'm focusing on improving my software engineering skills, solving Lee
 * Learn machine learning deeply
 * Build impactful software
 * Land great internships and opportunities
+* build something my own
 
 Thanks for visiting my profile ✨
